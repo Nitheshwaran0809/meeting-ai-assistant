@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+python-dotenv
+openai-whisper
+groq
+pydantic-settings
+ffmpeg-python
